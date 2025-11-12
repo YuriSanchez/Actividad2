@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionCitas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f85fcb6d0991790e9499f0935fdd5a2c0f2501f6")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionCitas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionCitas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
